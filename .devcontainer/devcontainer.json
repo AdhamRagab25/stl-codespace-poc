@@ -1,0 +1,26 @@
+// Deliberately minimal. There is no "image" or "build" line, so Codespaces uses its
+// default image (Ubuntu with g++, gdb, cmake already installed). That means nothing
+// to build when a student opens the codespace, and GitHub doesn't count the default
+// image against students' free storage.
+{
+  "name": "C++ STL tutorial",
+  "customizations": {
+    "codespaces": {
+      // Opened automatically for students, like Codeboard's file tree.
+      "openFiles": ["exercise1.h", "README.md"]
+    },
+    "vscode": {
+      // C/C++ extension: red squiggles for errors, and the F5 debugger.
+      "extensions": ["ms-vscode.cpptools"],
+      "settings": {
+        "C_Cpp.default.cppStandard": "c++20",
+        "C_Cpp.default.compilerPath": "/usr/bin/g++",
+        "files.autoSave": "afterDelay",
+        // Copilot is free for students; switch off its inline suggestions so the
+        // 4-minute exercises aren't solved by autocomplete.
+        "editor.inlineSuggest.enabled": false,
+        "github.copilot.enable": { "*": false }
+      }
+    }
+  }
+}

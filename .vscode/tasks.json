@@ -1,0 +1,39 @@
+{
+  // Ctrl+Shift+B = "Compile & run" (Codeboard's Compile + Run buttons in one).
+  // The poll tasks are under Terminal > Run Task.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compile & run",
+      "type": "shell",
+      "command": "mkdir -p build && g++ -std=c++20 -Wall -g -D_GLIBCXX_DEBUG -fsanitize=address,undefined main.cpp -o build/exercises && ./build/exercises",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": { "base": "$gcc", "fileLocation": ["relative", "${workspaceFolder}"] },
+      "presentation": { "clear": true, "focus": true, "reveal": "always" }
+    },
+    {
+      "label": "Compile",
+      "type": "shell",
+      "command": "mkdir -p build && g++ -std=c++20 -Wall -g -D_GLIBCXX_DEBUG main.cpp -o build/exercises",
+      "problemMatcher": { "base": "$gcc", "fileLocation": ["relative", "${workspaceFolder}"] },
+      "presentation": { "clear": true, "reveal": "silent" }
+    },
+    {
+      "label": "Poll: run all cases (current file)",
+      "type": "shell",
+      "command": "bash scripts/poll.sh '${file}' all",
+      "problemMatcher": [],
+      "presentation": { "clear": true, "focus": true }
+    },
+    {
+      "label": "Poll: run one case (current file)",
+      "type": "shell",
+      "command": "bash scripts/poll.sh '${file}' ${input:case}",
+      "problemMatcher": [],
+      "presentation": { "clear": true, "focus": true }
+    }
+  ],
+  "inputs": [
+    { "id": "case", "type": "pickString", "description": "Which case?", "options": ["A", "B", "C", "D", "E"] }
+  ]
+}

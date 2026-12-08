@@ -1,0 +1,16 @@
+{
+  // F5: compile, then run the checks under the debugger (set breakpoints with F9).
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug exercises",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/exercises",
+      "cwd": "${workspaceFolder}",
+      "MIMode": "gdb",
+      "preLaunchTask": "Compile",
+      "setupCommands": [{ "text": "-enable-pretty-printing", "ignoreFailures": true }]
+    }
+  ]
+}
