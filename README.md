@@ -1,6 +1,6 @@
 # C++ STL tutorial in GitHub Codespaces (PoC)
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/OWNER/REPO?quickstart=1)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/AdhamRagab25/stl-codespace-poc?quickstart=1)
 
 A proof of concept for running Codeboard-style tutorial exercises in GitHub Codespaces
 (Codeboard.io shuts down on Jan 31, 2027). Same layout as the old Codeboard projects:
